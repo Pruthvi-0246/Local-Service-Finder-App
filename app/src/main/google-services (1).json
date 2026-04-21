@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "58546524017",
+    "firebase_url": "https://local-service-finder-app-bd4c3-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "local-service-finder-app-bd4c3",
+    "storage_bucket": "local-service-finder-app-bd4c3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:58546524017:android:ca6c0e7168a42dfc3ab0d0",
+        "android_client_info": {
+          "package_name": "com.example.localservicefinderapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAToKVgmxjvEluxqTO38-PUPVk7k3b1NtA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
